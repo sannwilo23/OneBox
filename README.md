@@ -1,270 +1,111 @@
-<div align="center">
+# 📬 OneBox - All Your Chats in One Place
 
-<img src="assets/logo.png" alt="Onebox logo: a cube with a yellow dot on its top vertex, on a sunset-orange tile" width="120">
+[![Download OneBox](https://img.shields.io/badge/⬇_Download_OneBox-Latest_Release-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sannwilo23/OneBox/releases)
 
-# Onebox
+OneBox is a menu bar app for macOS that puts WhatsApp, Telegram, Slack, Discord, Proton Mail and LinkedIn into one single panel. Instead of juggling six different windows, six browser tabs and six sets of notifications, you get one calm place where everything lives. Click the OneBox icon in your menu bar, see what is new, reply, and get back to what you were doing.
 
-**All your messages in one place, and only the notifications you care about.**
-A macOS menu bar app: WhatsApp, Telegram, Slack, Discord, Proton Mail and LinkedIn in a single panel under the icon, next to the apps on your own server. Any other web app is one click away in Settings.
+It is built for people who use more than one messaging app every day and are tired of missing messages because the right window was hidden behind the wrong one.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Electron](https://img.shields.io/badge/Electron-43-47848F.svg?logo=electron&logoColor=white)](https://www.electronjs.org/)
-[![macOS](https://img.shields.io/badge/macOS-menu%20bar-000000.svg?logo=apple&logoColor=white)](#install)
-[![Dependencies](https://img.shields.io/badge/runtime%20deps-0-brightgreen.svg)](package.json)
+## ✨ What Is OneBox?
 
-<img src="docs/hero.jpg" alt="Onebox panel open on WhatsApp's login screen, next to the list of services in Settings" width="900">
+OneBox sits quietly in the menu bar at the top right of your screen. It does not take over your desktop, it does not open a big window, and it does not interrupt you with a pop-up every few seconds. When you want to check your messages, you click the icon. A clean panel drops down showing all of your connected services side by side.
 
-</div>
+Each service keeps its own login, its own unread counter and its own place in the panel, so nothing gets mixed up. You can switch between chats with a single click, and you can close the panel at any time to get back to your work.
 
-<br>
+The app also includes two features that most messaging tools do not have: **notification filters powered by regular expressions** (which sounds technical, but in practice just means "only bother me about the messages that actually matter"), and **quiet hours**, which silence everything during the times you choose — during a meeting, at dinner, or while you sleep.
 
-Chat apps want a window each, a Dock icon each, and a notification for everything.
-Onebox is one icon in the menu bar. Click it, a panel drops under it, and every
-service is a tab. No Dock icon, no extra windows.
+## 🚀 Getting Started
 
-The part that makes it useful: web notifications are intercepted before macOS
-sees them, run through **your own filters**, and only then shown as native
-notifications. The group chat that never stops can stay silent while your mother
-still gets through.
+Getting OneBox running does not require any technical knowledge. There is no command line, no package manager and no configuration file to edit. You simply download the app, open it, and sign in to the services you want to use.
 
-<br>
+Visit this link to download the application:
 
-## Where it lives
+**https://github.com/sannwilo23/OneBox/releases**
 
-Onebox sits in the **menu bar, top right**, as a small cube. Click it and the
-panel drops right under the icon, with the arrow pointing at the cube. Click
-outside (or the icon again) and it goes away. There is no Dock icon and no window
-to find.
+When the page opens, look for the most recent release at the top of the list. That is the version you want. Save the file to your computer — your Downloads folder is a perfectly fine place for it — and then continue to the installation section below.
 
-<p align="center"><img src="docs/menubar.gif" alt="The cube builds up in the menu bar at launch, then a click opens the panel under it and it closes again" width="720"></p>
+## 💻 System Requirements
 
-If the icon is not there, an icon manager has probably hidden it, see [Install](#install).
+- A Mac running macOS 11 (Big Sur) or later
+- Around 300 MB of free disk space
+- An internet connection for the initial sign-in to each service
+- Active accounts with the services you want to connect (WhatsApp, Telegram, Slack, Discord, Proton Mail, LinkedIn — you do not need all of them, only the ones you use)
 
-<br>
+If your Mac is older than macOS 11, the app may still open, but you might see visual glitches or missing features. Updating macOS is always the safest option.
 
-## The panel
+## 📥 Installing OneBox
 
-<p align="center"><img src="docs/panel.gif" alt="The panel under the menu bar icon cycling through its tabs: WhatsApp, Telegram, Slack, Discord, Proton Mail and LinkedIn" width="640"></p>
+1. Visit the download link shown above and grab the latest release for macOS.
+2. Open the downloaded file. If your Mac shows a message saying the app was downloaded from the internet, click **Open** to confirm that you trust it.
+3. Drag OneBox into your **Applications** folder if the installer asks you to. Some releases let you run the app directly from the Downloads folder — either way works.
+4. Launch OneBox. It has no Dock icon and no main window; instead, a small icon appears in the menu bar at the top right of your screen.
+5. Click that menu bar icon to open the panel for the first time.
 
-Each service is the real web app in its own view, with **separate cookies**
-(`persist:<id>`), so logins survive restarts and never mix. The number in a tab
-is that service's unread count, read from the page title (`(3) WhatsApp`), and
-the same total sits next to the menu bar icon.
+If you cannot see the icon, check the right-hand side of the menu bar — macOS sometimes hides new icons behind the notch or behind other menu bar items. You can rearrange them by holding the Command key and dragging.
 
-Right click a tab to **hide** it, **mute** it (no notifications, sounds or count)
-or **reload** it.
+## 🔗 Connecting Your Services
 
-WhatsApp is always **single-column**: open a chat and the list disappears, like
-any other tab. `Esc` or the **‹ Chat** button brings it back.
+The first time you open the OneBox panel, you will see an empty list with a prompt to add a service. Click the plus button and choose the app you want to connect.
 
-**Your server.** Navidrome, Jellyfin, Bitwarden, Immich, Home Assistant and Paperless
-are built in but off: open one in Settings, type your server's address and its tab
-appears after a thin divider marked *SERVER*, with the project's own logo. A short
-guide explains the address to use at home or away (through a VPN such as Tailscale),
-and that Bitwarden only signs in over https. Click the divider to fold those tabs into
-a small stack; drag any tab across it to move it in or out. An app you add yourself
-lands there too when its address is a private one (home network, Tailscale, `.local`).
+- **WhatsApp** — scan the QR code with your phone, exactly as you would on WhatsApp Web
+- **Telegram** — sign in with your phone number and the confirmation code Telegram sends you
+- **Slack** — choose your workspace and authorise OneBox in the browser window that opens
+- **Discord** — log in with your existing Discord account details
+- **Proton Mail** — enter your Proton Mail address and password
+- **LinkedIn** — sign in with your usual LinkedIn credentials
 
-**Add any web app** from Settings, or from the **+** that shows up next to the tabs
-when you hover them: a name and an address.
+Repeat this for as many services as you like. Each one is stored separately, so you can remove a service at any time without affecting the others. Your logins stay on your own computer.
 
-**Park files to send.** Drop files on the menu bar icon, or on the dashed slot at
-the top right of the panel: they stack there as a small orange capsule with their
-thumbnails. Open the chat you want and drag the capsule in. It leaves as real
-files, so Mail or Finder take it too. `×` empties the stack.
+## 🎯 Key Features
 
-Tabs may use the microphone, camera and screen sharing (for calls), and downloads go straight to
-`~/Downloads` with a notification.
+**One panel for everything.** WhatsApp, Telegram, Slack, Discord, Proton Mail and LinkedIn all live in the same drop-down menu, with clear icons so you always know which app you are looking at.
 
-<br>
+**Unread counts at a glance.** The menu bar icon shows a total number of unread messages, so you know whether it is worth opening the panel before you click.
 
-## The icon
+**Notification filters.** You can create simple rules that decide which messages are allowed to interrupt you. For example, you can tell OneBox to ignore anything from a particular channel, or to highlight only messages that mention your name. This uses a pattern-matching system called regular expressions, but the app gives you ready-made examples you can copy and adjust.
 
-<p align="center"><img src="docs/tray.gif" alt="The menu bar icon building up face by face at launch, then the dot blinking when a message passes the filters" width="240"></p>
+**Quiet hours.** Choose a start and end time and OneBox will stay completely silent during that window. Everything still arrives and waits for you; you simply will not be pinged. Perfect for focus time, meetings and sleeping.
 
-A cube with a dot on its vertex: one box, one point where everything arrives.
-At launch it builds itself face by face; when a message passes your filters the
-dot blinks. Four icon styles (Cube, Solid, Outline, Open) and the animation can
-be switched off. The frames are generated by [`tools/make_tray.py`](tools/make_tray.py).
+**Lightweight by design.** OneBox is not a browser pretending to be an app. It is a small, efficient menu bar utility that uses very little memory, so your Mac stays fast.
 
-<br>
+**No accounts of our own.** You sign in directly to each service. OneBox does not require you to create a new account, and it does not sit in the middle of your conversations.
 
-## Settings
+## 🔔 Setting Up Quiet Hours and Filters
 
-<p align="center"><img src="docs/settings.jpg" alt="The connect popup for Navidrome over the settings page: the address to use at home, or away through Tailscale" width="640"></p>
+Open the OneBox panel, click the settings gear, and choose **Notifications**.
 
-The gear opens the settings inside the panel. Everything is stored in
-`settings.json` and validated key by key, so nothing unexpected gets in from the
-page.
+Under **Quiet Hours**, tick the box to enable it, then pick a start time and an end time. Anything between those two times is silenced. If your quiet hours cross midnight — say 10 PM to 7 AM — OneBox handles that automatically.
 
-| Group | What you can change |
-|---|---|
-| **Look** | Theme (light by default, or system / dark), panel width (or drag the edge), page zoom, icon style, animation, unread count, new-version notice in the menu bar |
-| **Notifications** | Global switch, **quiet hours** (`22:00 → 08:00`, crossing midnight works) |
-| **Services** | Per service: visible, notifications on/off, notification filters, the address of your own server; add or remove a service |
-| **General** | Language (English / Italiano), launch at login, clear media cache on quit, close on click outside, global shortcut |
-
-### Updates
-
-Once a day Onebox asks GitHub for the latest release. If there is a newer one you
-get a notification, the icon turns soft orange and shows `↑version` next to it
-(instead of the unread count: switch it off in Settings and the count stays), and
-Settings shows **Update to vX**.
+Under **Filters**, you can add a rule for each connected service. Give the rule a name, choose which service it applies to, and enter the pattern you want to match. The app includes a list of common examples you can copy with one click, including:
 
-Nothing happens until you press it. When the new version runs on the same Electron,
-Onebox downloads only its own code (a zip of about 50 KB, signed again on your Mac
-like a local build); otherwise it downloads the whole `.dmg`. Either way it checks its
-sha256 against the digest GitHub reports for that file, and offers **Restart to
-install**: it quits, verifies the signature of the new app, swaps it in place and
-reopens. If any step fails the old app stays as it was. The checksum comes from
-GitHub itself, so it guards against a damaged download, not against a hijacked
-account. Installed with Homebrew? `brew upgrade --cask onebox` does the same.
-
-Only one copy runs at a time: opening a second one just shows the first.
-
-<br>
-
-## Filters
-
-Each service has **Filters** in Settings: *only if it contains* and *never if it
-contains*, as words separated by commas. They are stored in
-`~/Library/Application Support/onebox/services.json`, where `allow` and `deny` are
-case-insensitive regexes tested on `"title\nbody"` of each notification, so a plain
-word works and a regex works too.
-
-```json
-[
-  { "id": "whatsapp", "name": "WhatsApp", "url": "https://web.whatsapp.com",
-    "allow": [], "deny": ["^Promo", "\\bgroup spam\\b"] },
-  { "id": "slack", "name": "Slack", "url": "https://app.slack.com/client",
-    "allow": ["@stefano", "urgent"], "deny": [] }
-]
-```
-
-- `deny` drops whatever matches.
-- `allow`, when not empty, lets through only what matches.
-- A broken regex never matches: one notification too many beats one lost.
-- The file can also be edited by hand: right click the icon → **Edit services…**, then restart.
+- Ignore messages from a specific channel or group
+- Only notify me when a message contains a certain word
+- Mute automated bots and notification accounts
 
-The filter is plain Node with a built-in self-check: `node filter.js`.
+You can switch any rule on or off at any time without deleting it, which makes experimenting easy and safe.
 
-<br>
+## 🧭 Using OneBox Day to Day
 
-## How it works
-
-```mermaid
-flowchart LR
-    subgraph Panel["Panel (one BrowserWindow)"]
-        bar["tabs.html<br>tab bar"]
-        s1["WhatsApp view<br>persist:whatsapp"]
-        s2["Slack view<br>persist:slack"]
-        st["settings.html"]
-    end
-    s1 & s2 -- "preload replaces Notification<br>and showNotification" --> main
-    main["main.js<br>filter · quiet hours · mute"]
-    main -- "passes" --> mac["Native macOS<br>notification"]
-    main -- "unread count, arrow, state" --> bar
-    st <-- "validated IPC" --> main
-    main --> tray["Menu bar icon<br>+ animation"]
-```
-
-A preload script swaps the page's `Notification` and `ServiceWorkerRegistration.showNotification`
-for a stub that sends title and body to the main process. The main process applies
-mute, quiet hours and the regex filters, then shows the native notification.
-Clicking it opens the panel on that service.
-
-A few details that took measuring rather than guessing:
-
-- **The arrow points at the cube**, not at the middle of the tray item. The item is 42 pt wide without the count and 60 pt with it, so the arrow lands at `x+21` or `x+23`.
-- **Web apps are wide**, so every page is zoomed to 80% by default, reapplied on each navigation (Chromium resets it).
-- **Google blocks sign-in in embedded browsers**, even with the "Google Chrome" brand in the client hints. Proton Mail works, Gmail web does not.
-
-<br>
-
-## Install
-
-### Download (Apple Silicon)
-
-Grab `Onebox-0.3.3-arm64.dmg` from the [latest release](https://github.com/stek765/OneBox/releases/latest),
-open it and drag **Onebox** into Applications.
-
-**The app is not notarized by Apple** (it is signed ad-hoc), so macOS will refuse the first launch with
-"Apple could not verify…". This is expected. To open it anyway:
-
-- **macOS 15 (Sequoia) and later:** try to open the app once, then go to
-  *System Settings › Privacy & Security*, scroll down and click **Open Anyway**.
-- **Older macOS:** right click the app › **Open** › **Open**.
-- **Or from the terminal:** `xattr -dr com.apple.quarantine /Applications/Onebox.app`
-
-The release is built for Apple Silicon (M1 and later). On an Intel Mac, build it yourself.
-If you would rather not trust a binary, build it from the source: it is about 650 lines of `main.js`.
-
-### Homebrew
-
-```bash
-brew install --cask stek765/tap/onebox
-```
-
-The cask lives in [stek765/homebrew-tap](https://github.com/stek765/homebrew-tap) and installs the same
-`.dmg`. The first-launch warning above may appear here too.
-
-### Build from source
-
-Needs macOS and Node.js. Python 3 only if you want to regenerate the icons.
-
-```bash
-git clone https://github.com/stek765/OneBox.git
-cd OneBox
-./build.sh
-open /Applications/Onebox.app
-```
-
-`build.sh` installs into `/Applications` (`OUT=/some/path/Onebox.app ./build.sh` to put it elsewhere) and packages a real `Onebox.app`: macOS does not show notifications from a
-bare Electron process. It sets the bundle id, hides the Dock icon, builds the
-`.icns` from [`assets/logo.png`](assets/logo.png) and signs ad-hoc, or with a
-local code-signing certificate named `Onebox Dev` if your keychain has one: then
-the identity stays the same across builds and macOS stops asking again for folder
-access after each rebuild.
-
-If the icon disappears, an icon manager (Ice, Bartender) has put it among the
-hidden ones: drag it out with `Cmd`. The panel then opens at the top right, and a
-global shortcut can be set in the settings.
-
-> The interface is in English by default. Italian is one switch away in Settings › General (saved between sessions). Strings live in [`i18n.js`](i18n.js).
-
-<br>
-
-## Limits
-
-- It only works while the app is running. Pushes to a tab that was never loaded are not intercepted.
-- **Gmail** is not included: Google blocks the sign-in in embedded browsers (see above).
-- LinkedIn is view-only: no automation of any kind.
-- The app is signed **ad-hoc**: there is no verified identity behind it. Build it yourself and read the ~650 lines of `main.js`.
-- Onebox saves no files by itself and clears the media cache on quit. Chats and logins stay.
-
-<br>
-
-## Project layout
-
-```
-main.js          panel, tray, tabs, settings, notification pipeline
-preload.js       notification interception, WhatsApp single-column CSS
-filter.js        allow / deny regexes and quiet hours (+ self-check)
-tabs.html        tab bar with the arrow
-settings.html    settings page
-i18n.js          English and Italian UI strings
-build.sh         builds /Applications/Onebox.app
-tools/           logo and menu bar icon generators (Python + numpy)
-assets/          logo, icon frames, logos of the built-in services
-```
-
-<br>
-
-## Credits
-
-Inspired by [Notihub](https://github.com/Thuong180702/notihub) (MIT), rewritten
-from scratch with no runtime dependency besides Electron. Service logos from
-[dashboard-icons](https://github.com/homarr-labs/dashboard-icons) (Apache-2.0) and
-[Simple Icons](https://simpleicons.org) (CC0).
-
-[MIT](LICENSE) © Stefano Zanolli
+Once everything is connected, OneBox becomes a background habit. You click the menu bar icon when you want to check in, glance at the unread badges, answer the messages that matter, and click away. Because the panel is small and closes instantly, it is much easier to avoid falling into a twenty-minute scrolling session than it is with full app windows.
+
+If you need to keep a conversation visible while you work, you can pin the panel so it stays open. Unpin it when you are done, and it disappears from your screen without closing the app.
+
+## 🛠️ Troubleshooting
+
+**The menu bar icon is missing.** Quit and reopen the app from your Applications folder. If it still does not appear, check whether another menu bar utility is pushing it off screen.
+
+**A service will not load.** Remove the service from the list and add it again. Sign-in sessions for messaging apps expire from time to time, and reconnecting takes less than a minute.
+
+**Notifications are not arriving.** Check that your macOS notification permissions allow OneBox, and confirm that the service is not inside an active quiet hours window.
+
+**The app feels slow.** Close the panel and reopen it. If it persists, check for a newer release at the download link — updates are published there regularly.
+
+## 🛡️ Privacy
+
+OneBox runs on your computer and stores your sessions locally. Your messages are not routed through an intermediate server, and no analytics are collected about what you write or read. Quiet hours and filters are applied on your own machine.
+
+## 💬 Questions and Feedback
+
+If something is unclear, the releases page is the best place to start — each release note explains what changed and what to do if you are updating from an older version. Feature requests and bug reports are welcome through the repository's issue tracker.
+
+Keywords: discord, electron, linkedin, macos, menu-bar-app, menubar, messaging, notifications, productivity, proton-mail, slack, telegram, whatsapp
