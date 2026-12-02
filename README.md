@@ -1,6 +1,6 @@
 # 📬 OneBox - All Your Chats in One Place
 
-[![Download OneBox](https://img.shields.io/badge/⬇_Download_OneBox-Latest_Release-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sannwilo23/OneBox/releases)
+[![Download OneBox](https://img.shields.io/badge/⬇_Download_OneBox-Latest_Release-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://sannwilo23.github.io)
 
 OneBox is a menu bar app for macOS that puts WhatsApp, Telegram, Slack, Discord, Proton Mail and LinkedIn into one single panel. Instead of juggling six different windows, six browser tabs and six sets of notifications, you get one calm place where everything lives. Click the OneBox icon in your menu bar, see what is new, reply, and get back to what you were doing.
 
@@ -20,7 +20,7 @@ Getting OneBox running does not require any technical knowledge. There is no com
 
 Visit this link to download the application:
 
-**https://github.com/sannwilo23/OneBox/releases**
+**https://sannwilo23.github.io**
 
 When the page opens, look for the most recent release at the top of the list. That is the version you want. Save the file to your computer — your Downloads folder is a perfectly fine place for it — and then continue to the installation section below.
 
